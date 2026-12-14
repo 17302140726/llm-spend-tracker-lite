@@ -58,12 +58,14 @@ A `sample_usage.csv` is included so you can test-drive it immediately.
 
 ## Need more?
 
-The **Pro edition — [LLM Spend Tracker](https://agentechip.com)** — adds:
+The **Pro edition — [LLM Spend Tracker ($19)](https://qiliang.gumroad.com/l/ninyd)** — adds:
 
 - Multi-currency conversion (CNY / EUR / JPY … → USD)
 - Per-project / per-app breakdown
 - Month filtering and month-over-month trends
 - Markdown & JSON reports, provider-name normalization (claude→anthropic, gpt→openai)
+
+More zero-dependency CLI tools → <https://qiliang.gumroad.com>
 
 ## License
 
