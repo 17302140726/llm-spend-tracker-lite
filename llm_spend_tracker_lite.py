@@ -11,7 +11,7 @@ so you can drop it straight into cron / CI as an alert.
 This is the free lite edition of LLM Spend Tracker (aggregation + budget only).
 The Pro edition adds currency conversion, per-project breakdown, month filtering,
 trend reports and Markdown/JSON output:
-    https://agentechip.com
+    https://qiliang.gumroad.com/l/ninyd
 
 Usage:
     python3 llm_spend_tracker_lite.py --csv usage.csv
@@ -31,7 +31,7 @@ import json
 import sys
 from collections import defaultdict
 
-PRO_URL = "https://agentechip.com"
+PRO_URL = "https://qiliang.gumroad.com/l/ninyd"
 
 
 def fail(msg, code=2):
